@@ -35,3 +35,9 @@ See [CONTRIBUTING.md](CONTRIBUTING.md). Existing features are starting points, n
 - Review the privacy/terms templates before any actual deployment. They are examples only.
 - Source distribution does not establish permission to publish. The original backend package declares ISC; confirm the original rights holder's permission, attribution requirements, and the license for the complete project before making a public repository. No new license grant is made by this cleanup.
 - Static source syntax checks are not a full integration or security audit.
+## Troubleshooting
+
+- Verify that Node.js version 20 or higher is installed.
+- Ensure MongoDB is running before starting the backend.
+- Install dependencies using npm ci.
+- Check that the required environment variables are configured.
