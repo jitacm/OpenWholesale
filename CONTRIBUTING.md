@@ -16,3 +16,13 @@ Suggested improvement areas:
 - Configurable store identity and contact details, safe payment test flows, localization.
 
 Never commit `.env` files, real personal information, access tokens, private documents, or production database exports. Do not test with actual payments. Avoid destructive operations on shared services.
+
+## Contributor Checklist
+
+Before submitting a pull request, make sure you have completed the following:
+- Followed the project's contribution guidelines.
+- Created a separate branch for the changes.
+- Tested the changes locally.
+- Used only synthetic or sample data.
+- Checked that no sensitive information or credentials are included.
+- Added a clear description of the changes in the pull request.
