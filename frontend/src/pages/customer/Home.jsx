@@ -883,9 +883,9 @@ const Home = () => {
                           <p className="text-white/80 text-sm sm:text-base mb-4">
                             {popupBanners[currentDealIndex]?.description || 'Save more when you buy in bulk'}
                           </p>
-                          <button className="bg-white text-primary px-6 py-2 rounded-lg font-semibold hover:bg-primary hover:text-white transition-colors text-sm">
-                            Shop Now →
-                          </button>
+                          <span className="inline-block bg-white text-primary px-6 py-2 rounded-lg font-semibold hover:bg-primary hover:text-white transition-colors text-sm">
+                         Shop Now →
+                        </span>
                         </motion.div>
                       </div>
                     </div>
